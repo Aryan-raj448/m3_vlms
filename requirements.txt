@@ -1,0 +1,7 @@
+peft
+bitsandbytes
+diffusers
+streamlit
+opencv-python
+sentencepiece
+torchvision
